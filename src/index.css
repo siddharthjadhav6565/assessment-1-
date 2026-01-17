@@ -1,0 +1,49 @@
+/* Layout spacing */
+.dashboard-container {
+  padding: 20px 30px;
+}
+
+/* Add Task card styling */
+.add-task-card {
+  border-radius: 12px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* Task input fields */
+.add-task-card input,
+.add-task-card textarea {
+  border-radius: 8px;
+}
+
+/* Task cards */
+.card {
+  border-radius: 12px;
+}
+
+.card-body h5 {
+  font-weight: 600;
+}
+
+.card-body .card-text {
+  font-size: 0.9rem;
+}
+
+/* Buttons spacing */
+.card-body .btn {
+  width: 110px;
+}
+
+/* Empty task message */
+.empty-message {
+  padding: 40px 0;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+/* Header (minor visual boost) */
+header.navbar {
+  border-bottom: 1px solid #004a9f;
+}
